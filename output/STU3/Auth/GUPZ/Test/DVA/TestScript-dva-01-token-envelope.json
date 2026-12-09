@@ -41,11 +41,7 @@
     {
       "extension": [
         {
-          "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-mapper",
-          "valueCode": "regex"
-        },
-        {
-          "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-mapper-argument",
+          "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-variable-regex-mapper",
           "valueString": "(?<=Bearer ).*$"
         }
       ],
@@ -57,11 +53,7 @@
     {
       "extension": [
         {
-          "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-mapper",
-          "valueCode": "regex"
-        },
-        {
-          "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-mapper-argument",
+          "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-variable-regex-mapper",
           "valueString": "(?<=Bearer )[A-Za-z0-9_-]+"
         }
       ],
@@ -130,6 +122,7 @@
               }
             ],
             "description": "Confirm that the token is a JWE in compact serialization, which has five dot separated parts. A token that was signed but not encrypted has three.",
+            "direction": "request",
             "stopTestOnFail": true,
             "warningOnly": false,
             "_value": {
@@ -150,11 +143,12 @@
                 "valueString": "dva-token-header"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-mapper",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-mapper-function",
                 "valueCode": "base64Decode"
               }
             ],
             "description": "Confirm that the JWE header declares alg as RSA-OAEP, the key encryption algorithm.",
+            "direction": "request",
             "stopTestOnFail": false,
             "warningOnly": false,
             "_value": {
@@ -175,11 +169,12 @@
                 "valueString": "dva-token-header"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-mapper",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-mapper-function",
                 "valueCode": "base64Decode"
               }
             ],
             "description": "Confirm that the JWE header declares enc as A256CBC-HS512, the content encryption algorithm.",
+            "direction": "request",
             "stopTestOnFail": false,
             "warningOnly": false,
             "_value": {
@@ -200,11 +195,12 @@
                 "valueString": "dva-token-header"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-mapper",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-mapper-function",
                 "valueCode": "base64Decode"
               }
             ],
             "description": "Confirm that the JWE header declares cty as JWT, which is what marks the payload as a nested JWT.",
+            "direction": "request",
             "stopTestOnFail": false,
             "warningOnly": false,
             "_value": {
@@ -225,11 +221,12 @@
                 "valueString": "dva-token-header"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-mapper",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-mapper-function",
                 "valueCode": "base64Decode"
               }
             ],
             "description": "Check whether the JWE header names the key it was encrypted with. Warning only: security.md requires a kid on the JWS header, which cannot be read from outside, and its JWE header table does not list one. Reported because key rotation under open-GUPZ issue #27 needs it.",
+            "direction": "request",
             "stopTestOnFail": false,
             "warningOnly": true,
             "_value": {
@@ -250,11 +247,7 @@
                 "valueCode": "notExists"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type",
-                "valueCode": "queryParameter"
-              },
-              {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type-argument",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-query-parameter",
                 "valueString": "patient"
               }
             ],
@@ -272,11 +265,7 @@
                 "valueCode": "notExists"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type",
-                "valueCode": "queryParameter"
-              },
-              {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type-argument",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-query-parameter",
                 "valueString": "subject"
               }
             ],
@@ -294,11 +283,7 @@
                 "valueCode": "notExists"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type",
-                "valueCode": "queryParameter"
-              },
-              {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type-argument",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-query-parameter",
                 "valueString": "patient:identifier"
               }
             ],
@@ -316,11 +301,7 @@
                 "valueCode": "notExists"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type",
-                "valueCode": "queryParameter"
-              },
-              {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type-argument",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-query-parameter",
                 "valueString": "subject:identifier"
               }
             ],

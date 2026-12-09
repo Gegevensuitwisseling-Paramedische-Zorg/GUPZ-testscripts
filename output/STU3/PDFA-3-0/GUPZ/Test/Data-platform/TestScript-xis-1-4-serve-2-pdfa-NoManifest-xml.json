@@ -89,10 +89,6 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Baltus}"
-              },
-              {
-                "field": "Accept",
-                "value": "application/fhir+xml"
               }
             ],
             "type": {
@@ -105,7 +101,8 @@
             "responseId": "documentreference-search-response",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true
+            "encodeRequestUrl": true,
+            "accept": "xml"
           }
         },
         {
@@ -357,21 +354,19 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Baltus}"
-              },
-              {
-                "field": "Accept",
-                "value": "application/fhir+xml"
               }
             ],
             "type": {
               "code": "read",
               "system": "http://hl7.org/fhir/restful-interaction"
             },
+            "resource": "Binary",
             "description": "Test XIS server to serve Binary resource.",
             "url": "${pdfa1-url}",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true
+            "encodeRequestUrl": true,
+            "accept": "xml"
           }
         },
         {
@@ -414,21 +409,19 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Baltus}"
-              },
-              {
-                "field": "Accept",
-                "value": "application/fhir+xml"
               }
             ],
             "type": {
               "code": "read",
               "system": "http://hl7.org/fhir/restful-interaction"
             },
+            "resource": "Binary",
             "description": "Test XIS server to serve Binary resource.",
             "url": "${pdfa2-url}",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true
+            "encodeRequestUrl": true,
+            "accept": "xml"
           }
         },
         {

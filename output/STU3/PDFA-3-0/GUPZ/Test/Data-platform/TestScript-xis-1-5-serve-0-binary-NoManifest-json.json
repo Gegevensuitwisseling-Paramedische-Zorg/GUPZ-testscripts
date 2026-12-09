@@ -60,10 +60,6 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Baltus}"
-              },
-              {
-                "field": "Accept",
-                "value": "application/fhir+json"
               }
             ],
             "type": {
@@ -75,7 +71,8 @@
             "params": "/example-pdfa-binary3",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true
+            "encodeRequestUrl": true,
+            "accept": "json"
           }
         },
         {
