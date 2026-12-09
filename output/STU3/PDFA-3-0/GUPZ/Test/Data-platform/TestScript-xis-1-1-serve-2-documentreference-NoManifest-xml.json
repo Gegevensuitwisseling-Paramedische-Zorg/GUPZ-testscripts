@@ -75,10 +75,6 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Baltus}"
-              },
-              {
-                "field": "Accept",
-                "value": "application/fhir+xml"
               }
             ],
             "type": {
@@ -90,7 +86,8 @@
             "params": "?status=current",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true
+            "encodeRequestUrl": true,
+            "accept": "xml"
           }
         },
         {

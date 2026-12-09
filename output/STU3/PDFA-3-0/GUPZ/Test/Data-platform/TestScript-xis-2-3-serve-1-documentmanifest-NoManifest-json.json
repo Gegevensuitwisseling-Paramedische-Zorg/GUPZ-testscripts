@@ -65,10 +65,6 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Schulte}"
-              },
-              {
-                "field": "Accept",
-                "value": "application/fhir+json"
               }
             ],
             "type": {
@@ -80,7 +76,8 @@
             "params": "?status=current&created=ge${DATE, T, D,-365}&created=le${DATE, T, D,-60}",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true
+            "encodeRequestUrl": true,
+            "accept": "json"
           }
         },
         {

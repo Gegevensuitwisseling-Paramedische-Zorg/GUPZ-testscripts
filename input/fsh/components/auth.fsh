@@ -31,8 +31,7 @@ RuleSet: operationSearchDocumentReference
 * test[=].action[+].operation.type = $restful-interaction#search
 * test[=].action[=].operation.resource = "DocumentReference"
 * test[=].action[=].operation.description = "Search for current DocumentReference resources."
-* test[=].action[=].operation.requestHeader[+].field = "Accept"
-* test[=].action[=].operation.requestHeader[=].value = "application/fhir+json"
+* test[=].action[=].operation.accept = #json
 * test[=].action[=].operation.destination = 1
 * test[=].action[=].operation.encodeRequestUrl = true
 * test[=].action[=].operation.origin = 1

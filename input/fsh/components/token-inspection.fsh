@@ -18,9 +18,7 @@
 // The whole token, everything after the Bearer prefix.
 RuleSet: variableIncomingToken(requestId)
 * variable[+].name = "dva-token"
-* variable[=].extension[+].url = $CL-ext-mapper
-* variable[=].extension[=].valueCode = #regex
-* variable[=].extension[+].url = $CL-ext-mapper-argument
+* variable[=].extension[+].url = $CL-ext-variable-regex-mapper
 * variable[=].extension[=].valueString = "(?<=Bearer ).*$"
 * variable[=].headerField = "Authorization"
 * variable[=].sourceId = "{requestId}"
@@ -30,9 +28,7 @@ RuleSet: variableIncomingToken(requestId)
 // stops at the first dot, so the match ends where the segment does.
 RuleSet: variableIncomingTokenHeader(requestId)
 * variable[+].name = "dva-token-header"
-* variable[=].extension[+].url = $CL-ext-mapper
-* variable[=].extension[=].valueCode = #regex
-* variable[=].extension[+].url = $CL-ext-mapper-argument
+* variable[=].extension[+].url = $CL-ext-variable-regex-mapper
 * variable[=].extension[=].valueString = "(?<=Bearer )[A-Za-z0-9_-]+"
 * variable[=].headerField = "Authorization"
 * variable[=].sourceId = "{requestId}"
@@ -52,6 +48,7 @@ RuleSet: assertTokenIsNestedJwt(stop, soft)
   * extension[+].url = $CL-ext-assert-input-variable
   * extension[=].valueString = "dva-token"
   * description = "Confirm that the token is a JWE in compact serialization, which has five dot separated parts. A token that was signed but not encrypted has three."
+  * direction = #request
   * stopTestOnFail = {stop}
   * warningOnly = {soft}
   * value.extension[+].url = $CL-ext-assert-regex-matches
@@ -63,9 +60,10 @@ RuleSet: assertTokenHeaderField(field, value, meaning, soft)
 * test[=].action[+].assert
   * extension[+].url = $CL-ext-assert-input-variable
   * extension[=].valueString = "dva-token-header"
-  * extension[+].url = $CL-ext-mapper
+  * extension[+].url = $CL-ext-assert-mapper-function
   * extension[=].valueCode = #base64Decode
   * description = "Confirm that the JWE header declares {field} as {value}, {meaning}."
+  * direction = #request
   * stopTestOnFail = false
   * warningOnly = {soft}
   * value.extension[+].url = $CL-ext-assert-regex-matches
@@ -81,9 +79,10 @@ RuleSet: assertTokenHeaderHasKid
 * test[=].action[+].assert
   * extension[+].url = $CL-ext-assert-input-variable
   * extension[=].valueString = "dva-token-header"
-  * extension[+].url = $CL-ext-mapper
+  * extension[+].url = $CL-ext-assert-mapper-function
   * extension[=].valueCode = #base64Decode
   * description = "Check whether the JWE header names the key it was encrypted with. Warning only: security.md requires a kid on the JWS header, which cannot be read from outside, and its JWE header table does not list one. Reported because key rotation under open-GUPZ issue #27 needs it."
+  * direction = #request
   * stopTestOnFail = false
   * warningOnly = true
   * value.extension[+].url = $CL-ext-assert-regex-matches
@@ -94,7 +93,7 @@ RuleSet: assertTokenHeaderHasKid
 // did not put it in the url, which open-GUPZ issue #73 settled and GUPZ-URL-001
 // records.
 //
-// A parameter is named through the queryParameter assert type, not matched as a
+// A parameter is named through the query parameter extension, not matched as a
 // substring of the url. The engine then parses the url and looks the name
 // up, so `patient` cannot be answered by a `patient_reference` somewhere in the
 // path, and percent-encoding of the value is nobody's problem. Four names,
@@ -108,9 +107,7 @@ RuleSet: assertNoQueryParam(param, soft)
 * test[=].action[+].assert
   * extension[+].url = $CL-ext-assert-additional-operators
   * extension[=].valueCode = #notExists
-  * extension[+].url = $CL-ext-assert-type
-  * extension[=].valueCode = #queryParameter
-  * extension[+].url = $CL-ext-assert-type-argument
+  * extension[+].url = $CL-ext-assert-query-parameter
   * extension[=].valueString = "{param}"
   * description = "Confirm that query parameter '{param}' was not present, so that no BSN travels in the url."
   * direction = #request

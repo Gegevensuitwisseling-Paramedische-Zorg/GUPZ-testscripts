@@ -225,10 +225,6 @@
             {
               "field": "Authorization",
               "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
-            },
-            {
-              "field": "Accept",
-              "value": "application/fhir+xml"
             }
           ],
           "type": {
@@ -236,6 +232,8 @@
             "system": "http://fhir.interoplab.eu/fhir/CodeSystem/Interoplab-CL-operation-type"
           },
           "resource": "Patient",
+          "accept": "xml",
+          "contentType": "xml",
           "encodeRequestUrl": true,
           "params": "example-pdfa-kwalificatie1/$purge"
         }
@@ -255,10 +253,6 @@
             {
               "field": "Authorization",
               "value": "Bearer 79339c59-4908-4b0d-8b53-4520f9e4c7d5"
-            },
-            {
-              "field": "Accept",
-              "value": "application/fhir+xml"
             }
           ],
           "type": {
@@ -266,6 +260,8 @@
             "system": "http://fhir.interoplab.eu/fhir/CodeSystem/Interoplab-CL-operation-type"
           },
           "resource": "Patient",
+          "accept": "xml",
+          "contentType": "xml",
           "encodeRequestUrl": true,
           "params": "example-pdfa-kwalificatie2/$purge"
         }
@@ -288,14 +284,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -306,6 +294,8 @@
             },
             "resource": "Patient",
             "description": "PUT Patient/example-pdfa-kwalificatie1",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${Patient-example-pdfa-kwalificatie1-id}",
             "sourceId": "Patient-example-pdfa-kwalificatie1"
@@ -324,14 +314,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 79339c59-4908-4b0d-8b53-4520f9e4c7d5"
               }
@@ -342,6 +324,8 @@
             },
             "resource": "Patient",
             "description": "PUT Patient/example-pdfa-kwalificatie2",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${Patient-example-pdfa-kwalificatie2-id}",
             "sourceId": "Patient-example-pdfa-kwalificatie2"
@@ -360,14 +344,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -378,6 +354,8 @@
             },
             "resource": "Binary",
             "description": "PUT Binary/pdfa-binary1",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${Binary-pdfa-binary1-id}",
             "sourceId": "Binary-pdfa-binary1"
@@ -396,14 +374,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -414,6 +384,8 @@
             },
             "resource": "Binary",
             "description": "PUT Binary/pdfa-binary2",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${Binary-pdfa-binary2-id}",
             "sourceId": "Binary-pdfa-binary2"
@@ -432,14 +404,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -450,6 +414,8 @@
             },
             "resource": "Binary",
             "description": "PUT Binary/pdfa-binary3",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${Binary-pdfa-binary3-id}",
             "sourceId": "Binary-pdfa-binary3"
@@ -468,14 +434,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -486,6 +444,8 @@
             },
             "resource": "Binary",
             "description": "PUT Binary/pdfa-binary4",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${Binary-pdfa-binary4-id}",
             "sourceId": "Binary-pdfa-binary4"
@@ -504,14 +464,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -522,6 +474,8 @@
             },
             "resource": "Binary",
             "description": "PUT Binary/pdfa-binary5",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${Binary-pdfa-binary5-id}",
             "sourceId": "Binary-pdfa-binary5"
@@ -540,14 +494,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -558,6 +504,8 @@
             },
             "resource": "Binary",
             "description": "PUT Binary/pdfa-binary6",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${Binary-pdfa-binary6-id}",
             "sourceId": "Binary-pdfa-binary6"
@@ -576,14 +524,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -594,6 +534,8 @@
             },
             "resource": "DocumentReference",
             "description": "PUT DocumentReference/pdfa-documentreference1",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${DocumentReference-pdfa-documentreference1-id}",
             "sourceId": "DocumentReference-pdfa-documentreference1"
@@ -612,14 +554,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -630,6 +564,8 @@
             },
             "resource": "DocumentReference",
             "description": "PUT DocumentReference/pdfa-documentreference2",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${DocumentReference-pdfa-documentreference2-id}",
             "sourceId": "DocumentReference-pdfa-documentreference2"
@@ -648,14 +584,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -666,6 +594,8 @@
             },
             "resource": "DocumentReference",
             "description": "PUT DocumentReference/pdfa-documentreference3",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${DocumentReference-pdfa-documentreference3-id}",
             "sourceId": "DocumentReference-pdfa-documentreference3"
@@ -684,14 +614,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -702,6 +624,8 @@
             },
             "resource": "DocumentReference",
             "description": "PUT DocumentReference/pdfa-documentreference4",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${DocumentReference-pdfa-documentreference4-id}",
             "sourceId": "DocumentReference-pdfa-documentreference4"
@@ -720,14 +644,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -738,6 +654,8 @@
             },
             "resource": "DocumentReference",
             "description": "PUT DocumentReference/pdfa-documentreference5",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${DocumentReference-pdfa-documentreference5-id}",
             "sourceId": "DocumentReference-pdfa-documentreference5"
@@ -756,14 +674,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -774,6 +684,8 @@
             },
             "resource": "DocumentReference",
             "description": "PUT DocumentReference/pdfa-documentreference6",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${DocumentReference-pdfa-documentreference6-id}",
             "sourceId": "DocumentReference-pdfa-documentreference6"
@@ -792,14 +704,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+xml"
-              },
-              {
-                "field": "Content-Type",
-                "value": "application/fhir+xml"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer 121c15f1-f352-485e-979e-04a131bc6238"
               }
@@ -810,6 +714,8 @@
             },
             "resource": "DocumentReference",
             "description": "PUT DocumentReference/pdfa-documentreference7",
+            "accept": "xml",
+            "contentType": "xml",
             "encodeRequestUrl": true,
             "params": "/${DocumentReference-pdfa-documentreference7-id}",
             "sourceId": "DocumentReference-pdfa-documentreference7"

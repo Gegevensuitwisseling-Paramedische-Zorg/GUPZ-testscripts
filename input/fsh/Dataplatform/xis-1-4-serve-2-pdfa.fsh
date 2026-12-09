@@ -69,6 +69,7 @@ RuleSet: xis-1-4-serve-2-pdfa-NoManifest-body
 * test[=].name = "Scenario 1.4 - Serve first PDFA document"
 * test[=].description = "Serve first PDFA document through a Binary resource."
 * test[=].action[+].operation.type = http://hl7.org/fhir/restful-interaction#read
+* test[=].action[=].operation.resource = "Binary"
 * test[=].action[=].operation.description = "Test XIS server to serve Binary resource."
 * test[=].action[=].operation.url = "${pdfa1-url}"
 * test[=].action[=].operation.destination = 1
@@ -98,6 +99,7 @@ RuleSet: xis-1-4-serve-2-pdfa-NoManifest-body
 * test[=].name = "Scenario 1.4 - Serve second PDFA document"
 * test[=].description = "Serve second PDFA document through a Binary resource."
 * test[=].action[+].operation.type = http://hl7.org/fhir/restful-interaction#read
+* test[=].action[=].operation.resource = "Binary"
 * test[=].action[=].operation.description = "Test XIS server to serve Binary resource."
 * test[=].action[=].operation.url = "${pdfa2-url}"
 * test[=].action[=].operation.destination = 1
@@ -128,22 +130,16 @@ InstanceOf: TestScript
 Usage: #definition
 * insert xis-1-4-serve-2-pdfa-NoManifest-meta(json, JSON)
 * insert xis-1-4-serve-2-pdfa-NoManifest-body
-* test[0].action[0].operation.requestHeader[+].field = "Accept"
-* test[0].action[0].operation.requestHeader[=].value = "application/fhir+json"
-* test[1].action[0].operation.requestHeader[+].field = "Accept"
-* test[1].action[0].operation.requestHeader[=].value = "application/fhir+json"
-* test[2].action[0].operation.requestHeader[+].field = "Accept"
-* test[2].action[0].operation.requestHeader[=].value = "application/fhir+json"
+* test[0].action[0].operation.accept = #json
+* test[1].action[0].operation.accept = #json
+* test[2].action[0].operation.accept = #json
 
 Instance: xis-1-4-serve-2-pdfa-NoManifest-xml
 InstanceOf: TestScript
 Usage: #definition
 * insert xis-1-4-serve-2-pdfa-NoManifest-meta(xml, XML)
 * insert xis-1-4-serve-2-pdfa-NoManifest-body
-* test[0].action[0].operation.requestHeader[+].field = "Accept"
-* test[0].action[0].operation.requestHeader[=].value = "application/fhir+xml"
-* test[1].action[0].operation.requestHeader[+].field = "Accept"
-* test[1].action[0].operation.requestHeader[=].value = "application/fhir+xml"
-* test[2].action[0].operation.requestHeader[+].field = "Accept"
-* test[2].action[0].operation.requestHeader[=].value = "application/fhir+xml"
+* test[0].action[0].operation.accept = #xml
+* test[1].action[0].operation.accept = #xml
+* test[2].action[0].operation.accept = #xml
 

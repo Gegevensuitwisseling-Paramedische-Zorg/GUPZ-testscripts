@@ -17,19 +17,6 @@ Every release names the open-GUPZ version it was written against. See
   XXX_Schulte that pointed at the Nictiz website now point at a Binary. AUTH-11
   and scenarios 1.1, 1.4, 2.1 and 2.5 identify the documents by the new codes.
   open-GUPZ [#105][i105].
-- The token and query parameter asserts of DVA-01, SELF-DVA-01, SELF-DVA-02
-  and SELF-DVA-04 use the extensions of the Conformancelab implementation guide
-  0.4.0-beta: `Interoplab-CL-ext-mapper` with
-  `Interoplab-CL-ext-mapper-argument` for the regex and `base64Decode`
-  mappers, and `Interoplab-CL-ext-assert-type` `queryParameter` with
-  `Interoplab-CL-ext-assert-type-argument` for a query parameter. An
-  input-variable assert no longer carries a `direction`.
-- Every operation sets `Accept`, and the load set also `Content-Type`, as a
-  request header with `application/fhir+json` or `application/fhir+xml`,
-  instead of `operation.accept` and `operation.contentType`, as the
-  implementation guide asks. The `$purge` call sends no `Content-Type`.
-- The two Binary reads of scenario 1.4 no longer name a resource type, because
-  they are made by url.
 
 ### Added
 

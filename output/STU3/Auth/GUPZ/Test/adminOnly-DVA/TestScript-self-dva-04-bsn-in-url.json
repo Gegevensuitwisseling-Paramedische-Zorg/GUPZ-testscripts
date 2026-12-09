@@ -82,11 +82,7 @@
                 "valueCode": "notExists"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type",
-                "valueCode": "queryParameter"
-              },
-              {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type-argument",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-query-parameter",
                 "valueString": "patient"
               }
             ],
@@ -104,11 +100,7 @@
                 "valueCode": "notExists"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type",
-                "valueCode": "queryParameter"
-              },
-              {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type-argument",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-query-parameter",
                 "valueString": "subject"
               }
             ],
@@ -126,11 +118,7 @@
                 "valueCode": "notExists"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type",
-                "valueCode": "queryParameter"
-              },
-              {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type-argument",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-query-parameter",
                 "valueString": "patient:identifier"
               }
             ],
@@ -148,11 +136,7 @@
                 "valueCode": "notExists"
               },
               {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type",
-                "valueCode": "queryParameter"
-              },
-              {
-                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-type-argument",
+                "url": "http://fhir.interoplab.eu/fhir/StructureDefinition/Interoplab-CL-ext-assert-query-parameter",
                 "valueString": "subject:identifier"
               }
             ],
