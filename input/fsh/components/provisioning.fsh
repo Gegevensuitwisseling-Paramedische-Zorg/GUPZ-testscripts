@@ -26,13 +26,13 @@ RuleSet: loadFixture(kind, id, file)
 * variable[=].expression = "{kind}.id"
 * variable[=].sourceId = "{kind}-{id}"
 
-// Clear out a patient and everything hanging off it, with the Conformancelab
-// operation code purge.
+// Clear out a patient and everything hanging off it, with the FHIR operation
+// $purge.
 RuleSet: purgePatient(id, token)
-* setup.action[+].operation.type = $CL-operation-type#purge
+* setup.action[+].operation.type = $restful-interaction#operation
 * setup.action[=].operation.resource = "Patient"
-* setup.action[=].operation.accept = #xml
-* setup.action[=].operation.contentType = #xml
+* setup.action[=].operation.accept = #application/fhir+xml
+* setup.action[=].operation.contentType = #application/fhir+xml
 * setup.action[=].operation.encodeRequestUrl = true
 * setup.action[=].operation.params = "{id}/$purge"
 * setup.action[=].operation.requestHeader[+].field = "Authorization"
@@ -49,8 +49,8 @@ RuleSet: putFixture(kind, id, token)
 * test[=].action[+].operation.type = $restful-interaction#update
 * test[=].action[=].operation.resource = "{kind}"
 * test[=].action[=].operation.description = "PUT {kind}/{id}"
-* test[=].action[=].operation.accept = #xml
-* test[=].action[=].operation.contentType = #xml
+* test[=].action[=].operation.accept = #application/fhir+xml
+* test[=].action[=].operation.contentType = #application/fhir+xml
 * test[=].action[=].operation.encodeRequestUrl = true
 * test[=].action[=].operation.params = "/${{kind}-{id}-id}"
 * test[=].action[=].operation.requestHeader[+].field = "Authorization"

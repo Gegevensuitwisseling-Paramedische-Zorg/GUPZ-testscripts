@@ -50,12 +50,12 @@ InstanceOf: TestScript
 Usage: #definition
 * insert xis-1-2-serve-0-documentreference-NoManifest-meta(json, JSON)
 * insert xis-1-2-serve-0-documentreference-NoManifest-body
-* test[0].action[0].operation.accept = #json
+* test[0].action[0].operation.accept = #application/fhir+json
 
 Instance: xis-1-2-serve-0-documentreference-NoManifest-xml
 InstanceOf: TestScript
 Usage: #definition
 * insert xis-1-2-serve-0-documentreference-NoManifest-meta(xml, XML)
 * insert xis-1-2-serve-0-documentreference-NoManifest-body
-* test[0].action[0].operation.accept = #xml
+* test[0].action[0].operation.accept = #application/fhir+xml
 

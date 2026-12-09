@@ -173,17 +173,17 @@ address out. Use the `clientAimedStub` RuleSet.
 
 ### Reading a token
 
-Three extensions in a chain:
+Three steps in a chain:
 
 1. A variable with `headerField` `Authorization` and a `sourceId` pointing at
-   the operation's `requestId`, carrying
-   `Interoplab-CL-ext-variable-regex-mapper` with the pattern `(?<=Bearer
+   the operation's `requestId`, carrying `Interoplab-CL-ext-mapper` `regex`
+   and `Interoplab-CL-ext-mapper-argument` with the pattern `(?<=Bearer
    )[A-Za-z0-9_-]+`. The lookbehind skips the scheme; the character class stops
    at the first dot, so the match is the first segment of the compact
    serialization, which is the protected header.
 2. An assert carrying `Interoplab-CL-ext-assert-input-variable` with that
-   variable's name and `Interoplab-CL-ext-assert-mapper-function`
-   `base64Decode`.
+   variable's name and `Interoplab-CL-ext-mapper` `base64Decode`. An
+   input-variable assert has no `direction` (invariant asr-7).
 3. `Interoplab-CL-ext-assert-regex-matches` on the assert's `value`, so the
    check is a pattern and not an exact string. `"alg"\s*:\s*"RSA-OAEP"`
    tolerates the whitespace a serialiser may or may not add.
@@ -193,8 +193,9 @@ groups, so a segment has to be isolated with lookaround. For a JWE only the
 protected header is readable; the claims need the private key. A second variable
 holds the whole token, `(?<=Bearer ).*$`, to count the segments.
 
-Mapper functions: `length`, `urlDecode`, `urlEncode`, `base64Decode`,
-`base64Encode`.
+Mapper codes: `length`, `urlDecode`, `urlEncode`, `base64Encode`,
+`base64Decode`, `base64UrlEncode`, `regex` and `canonicalize`. The last two
+need a `Interoplab-CL-ext-mapper-argument`.
 
 ### Asserts
 
