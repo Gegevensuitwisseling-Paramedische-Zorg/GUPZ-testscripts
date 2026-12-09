@@ -333,10 +333,16 @@ imported scripts have none, so this is a deviation from them.
 
 ### D-28 Operations use the `Interoplab-CL-operation-type` code system
 
-The imported scripts declare `purge` and `stub` against
+A stub declares `stub` from `.../CodeSystem/Interoplab-CL-operation-type`, which
+the IG defines. The imported scripts declare it against
 `.../CodeSystem/Interoplab-CL-operation-codes`, which the IG does not define.
-The IG defines `.../CodeSystem/Interoplab-CL-operation-type`. The engine matches
-on the code, so both run, but only one is a defined artefact.
+
+A call to `$purge` declares `purge` from the same code system, with the
+operation in `params`. The IG does not define that code; the FHIR type
+`operation` from `http://hl7.org/fhir/restful-interaction` is the defined form.
+With `operation` the request goes out without the empty Parameters body that
+`$purge` takes, and the server refuses it with a 400. `purge` stays until
+`operation` carries that body.
 
 ### D-29 Semantic Versioning
 
@@ -436,11 +442,11 @@ says both too much and too little: `patient=` also fires on a parameter that
 merely ends in `patient`, and it says nothing about a value that arrives
 percent-encoded.
 
-The query parameter extension names the parameter and the engine looks it up in
-the parsed url. Four names, because a BSN can travel as the parameter itself or
-through its `:identifier` modifier, and those are different parameters:
-`patient`, `subject`, `patient:identifier`, `subject:identifier`. This is the
-instrument the neighbouring Nictiz material already uses for the same question.
+The `queryParameter` assert type names the parameter and the engine looks it up
+in the parsed url. Four names, because a BSN can travel as the parameter itself
+or through its `:identifier` modifier, and those are different parameters:
+`patient`, `subject`, `patient:identifier`, `subject:identifier`. The
+neighbouring Nictiz material asks the same question by parameter name.
 
 One assert stays a substring on the url: the Burgerservicenummer naming system.
 That is a value and not a parameter, so no name can be given, and it is the only

@@ -50,6 +50,10 @@
           "operation": {
             "requestHeader": [
               {
+                "field": "Accept",
+                "value": "application/fhir+json"
+              },
+              {
                 "field": "Authorization",
                 "value": "Bearer ${auth-06-token}"
               }
@@ -60,7 +64,6 @@
             },
             "resource": "DocumentReference",
             "description": "Search for current DocumentReference resources.",
-            "accept": "json",
             "destination": 1,
             "encodeRequestUrl": true,
             "origin": 1,

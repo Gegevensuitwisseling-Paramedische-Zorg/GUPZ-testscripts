@@ -70,12 +70,14 @@ InstanceOf: TestScript
 Usage: #definition
 * insert xis-2-1-serve-1-documentreference-NoManifest-meta(json, JSON)
 * insert xis-2-1-serve-1-documentreference-NoManifest-body
-* test[0].action[0].operation.accept = #json
+* test[0].action[0].operation.requestHeader[+].field = "Accept"
+* test[0].action[0].operation.requestHeader[=].value = "application/fhir+json"
 
 Instance: xis-2-1-serve-1-documentreference-NoManifest-xml
 InstanceOf: TestScript
 Usage: #definition
 * insert xis-2-1-serve-1-documentreference-NoManifest-meta(xml, XML)
 * insert xis-2-1-serve-1-documentreference-NoManifest-body
-* test[0].action[0].operation.accept = #xml
+* test[0].action[0].operation.requestHeader[+].field = "Accept"
+* test[0].action[0].operation.requestHeader[=].value = "application/fhir+xml"
 

@@ -80,6 +80,10 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Baltus}"
+              },
+              {
+                "field": "Accept",
+                "value": "application/fhir+json"
               }
             ],
             "type": {
@@ -91,8 +95,7 @@
             "params": "?indexed=ge${DATE, T, D,-730}&indexed=le${DATE, T, D,-365}&status=current",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true,
-            "accept": "json"
+            "encodeRequestUrl": true
           }
         },
         {

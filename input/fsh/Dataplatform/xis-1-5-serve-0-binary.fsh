@@ -48,12 +48,14 @@ InstanceOf: TestScript
 Usage: #definition
 * insert xis-1-5-serve-0-binary-NoManifest-meta(json, JSON)
 * insert xis-1-5-serve-0-binary-NoManifest-body
-* test[0].action[0].operation.accept = #json
+* test[0].action[0].operation.requestHeader[+].field = "Accept"
+* test[0].action[0].operation.requestHeader[=].value = "application/fhir+json"
 
 Instance: xis-1-5-serve-0-binary-NoManifest-xml
 InstanceOf: TestScript
 Usage: #definition
 * insert xis-1-5-serve-0-binary-NoManifest-meta(xml, XML)
 * insert xis-1-5-serve-0-binary-NoManifest-body
-* test[0].action[0].operation.accept = #xml
+* test[0].action[0].operation.requestHeader[+].field = "Accept"
+* test[0].action[0].operation.requestHeader[=].value = "application/fhir+xml"
 
