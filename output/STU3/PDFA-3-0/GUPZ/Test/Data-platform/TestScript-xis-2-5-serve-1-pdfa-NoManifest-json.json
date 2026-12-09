@@ -84,6 +84,10 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Schulte}"
+              },
+              {
+                "field": "Accept",
+                "value": "application/fhir+json"
               }
             ],
             "type": {
@@ -96,8 +100,7 @@
             "responseId": "documentreference-search-response",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true,
-            "accept": "application/fhir+json"
+            "encodeRequestUrl": true
           }
         },
         {

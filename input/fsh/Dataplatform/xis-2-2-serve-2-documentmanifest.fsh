@@ -30,12 +30,14 @@ InstanceOf: TestScript
 Usage: #definition
 * insert xis-2-2-serve-2-documentmanifest-NoManifest-meta(json, JSON)
 * insert xis-2-2-serve-2-documentmanifest-NoManifest-body
-* test[0].action[0].operation.accept = #application/fhir+json
+* test[0].action[0].operation.requestHeader[+].field = "Accept"
+* test[0].action[0].operation.requestHeader[=].value = "application/fhir+json"
 
 Instance: xis-2-2-serve-2-documentmanifest-NoManifest-xml
 InstanceOf: TestScript
 Usage: #definition
 * insert xis-2-2-serve-2-documentmanifest-NoManifest-meta(xml, XML)
 * insert xis-2-2-serve-2-documentmanifest-NoManifest-body
-* test[0].action[0].operation.accept = #application/fhir+xml
+* test[0].action[0].operation.requestHeader[+].field = "Accept"
+* test[0].action[0].operation.requestHeader[=].value = "application/fhir+xml"
 
