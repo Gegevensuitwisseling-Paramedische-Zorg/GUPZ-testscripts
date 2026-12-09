@@ -33,12 +33,12 @@ RuleSet: loadFixture(kind, id, file)
 RuleSet: purgePatient(id, token)
 * setup.action[+].operation.type = $CL-operation-type#purge
 * setup.action[=].operation.resource = "Patient"
-* setup.action[=].operation.accept = #application/fhir+xml
-* setup.action[=].operation.contentType = #application/fhir+xml
 * setup.action[=].operation.encodeRequestUrl = true
 * setup.action[=].operation.params = "{id}/$purge"
 * setup.action[=].operation.requestHeader[+].field = "Authorization"
 * setup.action[=].operation.requestHeader[=].value = "Bearer {token}"
+* setup.action[=].operation.requestHeader[+].field = "Accept"
+* setup.action[=].operation.requestHeader[=].value = "application/fhir+xml"
 * setup.action[+].assert
   * description = "Confirm that the returned HTTP status is 200(OK) or 204(No Content)"
   * operator = #in
@@ -51,8 +51,10 @@ RuleSet: putFixture(kind, id, token)
 * test[=].action[+].operation.type = $restful-interaction#update
 * test[=].action[=].operation.resource = "{kind}"
 * test[=].action[=].operation.description = "PUT {kind}/{id}"
-* test[=].action[=].operation.accept = #application/fhir+xml
-* test[=].action[=].operation.contentType = #application/fhir+xml
+* test[=].action[=].operation.requestHeader[+].field = "Accept"
+* test[=].action[=].operation.requestHeader[=].value = "application/fhir+xml"
+* test[=].action[=].operation.requestHeader[+].field = "Content-Type"
+* test[=].action[=].operation.requestHeader[=].value = "application/fhir+xml"
 * test[=].action[=].operation.encodeRequestUrl = true
 * test[=].action[=].operation.params = "/${{kind}-{id}-id}"
 * test[=].action[=].operation.requestHeader[+].field = "Authorization"
