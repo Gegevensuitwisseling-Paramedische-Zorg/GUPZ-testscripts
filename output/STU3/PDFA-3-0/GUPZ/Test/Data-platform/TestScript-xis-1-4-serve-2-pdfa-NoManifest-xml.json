@@ -102,7 +102,7 @@
             "destination": 1,
             "origin": 1,
             "encodeRequestUrl": true,
-            "accept": "xml"
+            "accept": "application/fhir+xml"
           }
         },
         {
@@ -366,7 +366,7 @@
             "destination": 1,
             "origin": 1,
             "encodeRequestUrl": true,
-            "accept": "xml"
+            "accept": "application/fhir+xml"
           }
         },
         {
@@ -421,7 +421,7 @@
             "destination": 1,
             "origin": 1,
             "encodeRequestUrl": true,
-            "accept": "xml"
+            "accept": "application/fhir+xml"
           }
         },
         {

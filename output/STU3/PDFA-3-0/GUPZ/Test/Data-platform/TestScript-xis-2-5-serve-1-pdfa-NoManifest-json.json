@@ -97,7 +97,7 @@
             "destination": 1,
             "origin": 1,
             "encodeRequestUrl": true,
-            "accept": "json"
+            "accept": "application/fhir+json"
           }
         },
         {

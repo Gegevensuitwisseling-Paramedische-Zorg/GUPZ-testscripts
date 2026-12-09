@@ -130,16 +130,16 @@ InstanceOf: TestScript
 Usage: #definition
 * insert xis-1-4-serve-2-pdfa-NoManifest-meta(json, JSON)
 * insert xis-1-4-serve-2-pdfa-NoManifest-body
-* test[0].action[0].operation.accept = #json
-* test[1].action[0].operation.accept = #json
-* test[2].action[0].operation.accept = #json
+* test[0].action[0].operation.accept = #application/fhir+json
+* test[1].action[0].operation.accept = #application/fhir+json
+* test[2].action[0].operation.accept = #application/fhir+json
 
 Instance: xis-1-4-serve-2-pdfa-NoManifest-xml
 InstanceOf: TestScript
 Usage: #definition
 * insert xis-1-4-serve-2-pdfa-NoManifest-meta(xml, XML)
 * insert xis-1-4-serve-2-pdfa-NoManifest-body
-* test[0].action[0].operation.accept = #xml
-* test[1].action[0].operation.accept = #xml
-* test[2].action[0].operation.accept = #xml
+* test[0].action[0].operation.accept = #application/fhir+xml
+* test[1].action[0].operation.accept = #application/fhir+xml
+* test[2].action[0].operation.accept = #application/fhir+xml
 

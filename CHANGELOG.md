@@ -17,6 +17,17 @@ Every release names the open-GUPZ version it was written against. See
   XXX_Schulte that pointed at the Nictiz website now point at a Binary. AUTH-11
   and scenarios 1.1, 1.4, 2.1 and 2.5 identify the documents by the new codes.
   open-GUPZ [#105][i105].
+- The token and query parameter asserts of DVA-01, SELF-DVA-01, SELF-DVA-02
+  and SELF-DVA-04 use the extensions of the Conformancelab implementation guide
+  0.4.0-beta: `Interoplab-CL-ext-mapper` with
+  `Interoplab-CL-ext-mapper-argument` for the regex and `base64Decode` mappers, and `Interoplab-CL-ext-assert-type`
+  `queryParameter` with `Interoplab-CL-ext-assert-type-argument` for a query
+  parameter. An input-variable assert no longer carries a `direction`.
+- The load script calls `$purge` as a FHIR operation, with operation type
+  `operation` from `http://hl7.org/fhir/restful-interaction`.
+- `operation.accept` and `operation.contentType` name the FHIR MIME types
+  `application/fhir+json` and `application/fhir+xml` instead of `json` and
+  `xml`.
 
 ### Added
 

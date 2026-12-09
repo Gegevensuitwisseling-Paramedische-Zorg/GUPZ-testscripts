@@ -117,12 +117,12 @@ InstanceOf: TestScript
 Usage: #definition
 * insert xis-2-5-serve-1-pdfa-NoManifest-meta(json, JSON)
 * insert xis-2-5-serve-1-pdfa-NoManifest-body
-* test[0].action[0].operation.accept = #json
+* test[0].action[0].operation.accept = #application/fhir+json
 
 Instance: xis-2-5-serve-1-pdfa-NoManifest-xml
 InstanceOf: TestScript
 Usage: #definition
 * insert xis-2-5-serve-1-pdfa-NoManifest-meta(xml, XML)
 * insert xis-2-5-serve-1-pdfa-NoManifest-body
-* test[0].action[0].operation.accept = #xml
+* test[0].action[0].operation.accept = #application/fhir+xml
 
