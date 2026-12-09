@@ -26,10 +26,12 @@ RuleSet: loadFixture(kind, id, file)
 * variable[=].expression = "{kind}.id"
 * variable[=].sourceId = "{kind}-{id}"
 
-// Clear out a patient and everything hanging off it, with the FHIR operation
-// $purge.
+// Clear out a patient and everything hanging off it, with the operation type
+// purge. Conformancelab sends the empty Parameters body that $purge takes. With
+// the type operation from restful-interaction the request goes out without a
+// body and the server refuses it. See D-28.
 RuleSet: purgePatient(id, token)
-* setup.action[+].operation.type = $restful-interaction#operation
+* setup.action[+].operation.type = $CL-operation-type#purge
 * setup.action[=].operation.resource = "Patient"
 * setup.action[=].operation.accept = #application/fhir+xml
 * setup.action[=].operation.contentType = #application/fhir+xml
