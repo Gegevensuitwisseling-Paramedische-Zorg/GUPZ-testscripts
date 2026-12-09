@@ -228,8 +228,8 @@
             }
           ],
           "type": {
-            "code": "operation",
-            "system": "http://hl7.org/fhir/restful-interaction"
+            "code": "purge",
+            "system": "http://fhir.interoplab.eu/fhir/CodeSystem/Interoplab-CL-operation-type"
           },
           "resource": "Patient",
           "accept": "application/fhir+xml",
@@ -256,8 +256,8 @@
             }
           ],
           "type": {
-            "code": "operation",
-            "system": "http://hl7.org/fhir/restful-interaction"
+            "code": "purge",
+            "system": "http://fhir.interoplab.eu/fhir/CodeSystem/Interoplab-CL-operation-type"
           },
           "resource": "Patient",
           "accept": "application/fhir+xml",

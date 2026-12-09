@@ -337,10 +337,12 @@ A stub declares `stub` from `.../CodeSystem/Interoplab-CL-operation-type`, which
 the IG defines. The imported scripts declare it against
 `.../CodeSystem/Interoplab-CL-operation-codes`, which the IG does not define.
 
-A call to `$purge` is a FHIR operation: type `operation` from
-`http://hl7.org/fhir/restful-interaction`, with the operation in `params`. The
-imported scripts declare it as the code `purge`, which no code system of the IG
-defines.
+A call to `$purge` declares `purge` from the same code system, with the
+operation in `params`. The IG does not define that code; the FHIR type
+`operation` from `http://hl7.org/fhir/restful-interaction` is the defined form.
+With `operation` the request goes out without the empty Parameters body that
+`$purge` takes, and the server refuses it with a 400. `purge` stays until
+`operation` carries that body.
 
 ### D-29 Semantic Versioning
 

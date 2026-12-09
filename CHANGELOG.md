@@ -23,8 +23,6 @@ Every release names the open-GUPZ version it was written against. See
   `Interoplab-CL-ext-mapper-argument` for the regex and `base64Decode` mappers, and `Interoplab-CL-ext-assert-type`
   `queryParameter` with `Interoplab-CL-ext-assert-type-argument` for a query
   parameter. An input-variable assert no longer carries a `direction`.
-- The load script calls `$purge` as a FHIR operation, with operation type
-  `operation` from `http://hl7.org/fhir/restful-interaction`.
 - `operation.accept` and `operation.contentType` name the FHIR MIME types
   `application/fhir+json` and `application/fhir+xml` instead of `json` and
   `xml`.
