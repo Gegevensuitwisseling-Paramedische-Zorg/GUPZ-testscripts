@@ -37,6 +37,11 @@ Every release names the open-GUPZ version it was written against. See
 - Scenarios 1.1, 1.4 and 2.1 assert the document type, the discipline and the
   readable title.
 
+### Fixed
+
+- The description of AUTH-05 no longer contains `<token>`, which a markdown
+  viewer drops as an HTML tag.
+
 ## [0.1.0-connectathon.1] - 2026-09-17
 
 ### Changed
