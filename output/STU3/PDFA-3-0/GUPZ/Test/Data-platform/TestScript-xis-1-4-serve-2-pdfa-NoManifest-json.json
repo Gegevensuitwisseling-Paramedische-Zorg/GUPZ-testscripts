@@ -102,7 +102,7 @@
             "destination": 1,
             "origin": 1,
             "encodeRequestUrl": true,
-            "accept": "json"
+            "accept": "application/fhir+json"
           }
         },
         {
@@ -360,13 +360,12 @@
               "code": "read",
               "system": "http://hl7.org/fhir/restful-interaction"
             },
-            "resource": "Binary",
             "description": "Test XIS server to serve Binary resource.",
             "url": "${pdfa1-url}",
             "destination": 1,
             "origin": 1,
             "encodeRequestUrl": true,
-            "accept": "json"
+            "accept": "application/fhir+json"
           }
         },
         {
@@ -415,13 +414,12 @@
               "code": "read",
               "system": "http://hl7.org/fhir/restful-interaction"
             },
-            "resource": "Binary",
             "description": "Test XIS server to serve Binary resource.",
             "url": "${pdfa2-url}",
             "destination": 1,
             "origin": 1,
             "encodeRequestUrl": true,
-            "accept": "json"
+            "accept": "application/fhir+json"
           }
         },
         {

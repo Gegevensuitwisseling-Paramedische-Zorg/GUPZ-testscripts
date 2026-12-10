@@ -33,12 +33,12 @@ InstanceOf: TestScript
 Usage: #definition
 * insert xis-2-3-serve-1-documentmanifest-NoManifest-meta(json, JSON)
 * insert xis-2-3-serve-1-documentmanifest-NoManifest-body
-* test[0].action[0].operation.accept = #json
+* test[0].action[0].operation.accept = #application/fhir+json
 
 Instance: xis-2-3-serve-1-documentmanifest-NoManifest-xml
 InstanceOf: TestScript
 Usage: #definition
 * insert xis-2-3-serve-1-documentmanifest-NoManifest-meta(xml, XML)
 * insert xis-2-3-serve-1-documentmanifest-NoManifest-body
-* test[0].action[0].operation.accept = #xml
+* test[0].action[0].operation.accept = #application/fhir+xml
 

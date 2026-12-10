@@ -4,7 +4,7 @@ Usage: #definition
 * insert metadata(auth-05-no-bearer-prefix)
 * name = "Auth_05_no_bearer_prefix"
 * title = "AUTH-05 - A token sent without the Bearer prefix is refused"
-* description = "security.md prescribes the form Authorization: Bearer <token>. The same token without that prefix must not be accepted."
+* description = "security.md prescribes the form `Authorization: Bearer` followed by the token. The same token without that prefix must not be accepted."
 
 * insert serverAimed
 * insert variableToken(auth-05-token)

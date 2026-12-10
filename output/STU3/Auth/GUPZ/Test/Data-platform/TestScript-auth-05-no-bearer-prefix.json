@@ -60,7 +60,7 @@
             },
             "resource": "DocumentReference",
             "description": "Search for current DocumentReference resources.",
-            "accept": "json",
+            "accept": "application/fhir+json",
             "destination": 1,
             "encodeRequestUrl": true,
             "origin": 1,
@@ -114,5 +114,5 @@
   "publisher": "GUPZ",
   "name": "Auth_05_no_bearer_prefix",
   "title": "AUTH-05 - A token sent without the Bearer prefix is refused",
-  "description": "security.md prescribes the form Authorization: Bearer <token>. The same token without that prefix must not be accepted."
+  "description": "security.md prescribes the form `Authorization: Bearer` followed by the token. The same token without that prefix must not be accepted."
 }

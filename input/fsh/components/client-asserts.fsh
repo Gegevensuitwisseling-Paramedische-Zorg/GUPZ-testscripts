@@ -34,7 +34,7 @@ RuleSet: requestHeaderToken(token)
 //
 // These two asserts do not look inside the token. Reading the claims
 // out of the token is possible in principle, by chaining the regex mapper,
-// assert-input-variable and the base64Decode mapper function, but for a JWE
+// assert-input-variable and the base64Decode mapper, but for a JWE
 // only the outer header is readable, which holds alg, enc and kid. That is a
 // separate set and it is not built yet.
 // The argument is the warning switch the self test needs, for the reason D-31
