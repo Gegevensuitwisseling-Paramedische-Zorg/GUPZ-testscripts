@@ -54,10 +54,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+json"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer ${auth-11-token-patient-1}"
               }
@@ -68,6 +64,7 @@
             },
             "resource": "DocumentReference",
             "description": "Search for current DocumentReference resources.",
+            "accept": "application/fhir+json",
             "destination": 1,
             "encodeRequestUrl": true,
             "origin": 1,
@@ -122,10 +119,6 @@
           "operation": {
             "requestHeader": [
               {
-                "field": "Accept",
-                "value": "application/fhir+json"
-              },
-              {
                 "field": "Authorization",
                 "value": "Bearer ${auth-11-token-patient-2}"
               }
@@ -136,6 +129,7 @@
             },
             "resource": "DocumentReference",
             "description": "Search for current DocumentReference resources.",
+            "accept": "application/fhir+json",
             "destination": 1,
             "encodeRequestUrl": true,
             "origin": 1,

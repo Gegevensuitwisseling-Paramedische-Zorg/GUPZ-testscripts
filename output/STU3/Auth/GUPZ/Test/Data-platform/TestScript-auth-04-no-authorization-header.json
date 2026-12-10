@@ -42,18 +42,13 @@
       "action": [
         {
           "operation": {
-            "requestHeader": [
-              {
-                "field": "Accept",
-                "value": "application/fhir+json"
-              }
-            ],
             "type": {
               "code": "search",
               "system": "http://hl7.org/fhir/restful-interaction"
             },
             "resource": "DocumentReference",
             "description": "Search for current DocumentReference resources.",
+            "accept": "application/fhir+json",
             "destination": 1,
             "encodeRequestUrl": true,
             "origin": 1,

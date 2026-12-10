@@ -89,10 +89,6 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Baltus}"
-              },
-              {
-                "field": "Accept",
-                "value": "application/fhir+json"
               }
             ],
             "type": {
@@ -105,7 +101,8 @@
             "responseId": "documentreference-search-response",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true
+            "encodeRequestUrl": true,
+            "accept": "application/fhir+json"
           }
         },
         {
@@ -357,10 +354,6 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Baltus}"
-              },
-              {
-                "field": "Accept",
-                "value": "application/fhir+json"
               }
             ],
             "type": {
@@ -371,7 +364,8 @@
             "url": "${pdfa1-url}",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true
+            "encodeRequestUrl": true,
+            "accept": "application/fhir+json"
           }
         },
         {
@@ -414,10 +408,6 @@
               {
                 "field": "Authorization",
                 "value": "Bearer ${patient-token-XXX_Baltus}"
-              },
-              {
-                "field": "Accept",
-                "value": "application/fhir+json"
               }
             ],
             "type": {
@@ -428,7 +418,8 @@
             "url": "${pdfa2-url}",
             "destination": 1,
             "origin": 1,
-            "encodeRequestUrl": true
+            "encodeRequestUrl": true,
+            "accept": "application/fhir+json"
           }
         },
         {

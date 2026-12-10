@@ -24,10 +24,11 @@ Every release names the open-GUPZ version it was written against. See
   mappers, and `Interoplab-CL-ext-assert-type` `queryParameter` with
   `Interoplab-CL-ext-assert-type-argument` for a query parameter. An
   input-variable assert no longer carries a `direction`.
-- Every operation sets `Accept`, and the load set also `Content-Type`, as a
-  request header with `application/fhir+json` or `application/fhir+xml`,
-  instead of `operation.accept` and `operation.contentType`, as the
-  implementation guide asks. The `$purge` call sends no `Content-Type`.
+- `operation.accept` and `operation.contentType` name the FHIR MIME types
+  `application/fhir+json` and `application/fhir+xml` instead of `json` and
+  `xml`.
+- The load set calls `$purge` as the FHIR type `operation`, without a
+  `Content-Type`.
 - The two Binary reads of scenario 1.4 no longer name a resource type, because
   they are made by url.
 
